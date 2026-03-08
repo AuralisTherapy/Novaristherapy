@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="BdKEVSFfLf8SqhBr94uv-RTS7WQFud6ewFsM2SzzFts" />
+  <title>Novaris Massage Therapy | Luxury Mobile Massage in Naples, Florida</title>
+  <meta name="description" content="Novaris Massage Therapy offers luxury mobile massage in Naples, Florida. Swedish, deep tissue, sport, and pain relief massage delivered to your home with elegance, comfort, and professional care." />
+  <meta name="keywords" content="massage Naples Florida, mobile massage Naples, luxury massage Naples, Swedish massage Naples, deep tissue massage Naples, pain relief massage Naples" />
+  <meta name="theme-color" content="#c5a46d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f5f0;
+      --surface: #ffffff;
+      --surface-soft: #f3ede4;
+      --text: #22201c;
+      --muted: #625b52;
+      --gold: #b58f55;
+      --gold-deep: #9b7744;
+      --line: rgba(34, 32, 28, 0.10);
+      --shadow: 0 16px 40px rgba(34, 32, 28, 0.08);
+      --radius: 24px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(181,143,85,0.10), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(181,143,85,0.08), transparent 22%),
+        var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section-pad {
+      padding-left: max(0px, env(safe-area-inset-left));
+      padding-right: max(0px, env(safe-area-inset-right));
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(248, 245, 240, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .brand h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      line-height: 1;
+      letter-spacing: .02em;
+      color: var(--text);
+    }
+
+    .brand p {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+      display: none;
+      min-width: 48px;
+      min-height: 48px;
+      border-radius: 14px;
+      border: 1px solid rgba(0,0,0,0.08);
+      background: #fff;
+      color: var(--text);
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 82px;
+      left: 16px;
+      right: 16px;
+      z-index: 1200;
+      background: rgba(255,255,255,0.98);
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 24px;
+      box-shadow: 0 20px 40px rgba(34,32,28,0.14);
+      padding: 16px;
+    }
+
+    .mobile-menu.open {
+      display: grid;
+      gap: 10px;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #fbf8f3;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .mobile-menu .nav-cta-mobile {
+      background: linear-gradient(180deg, #d2b381, var(--gold));
+      color: #fff;
+      text-align: center;
+    }
+
+    nav a {
+      color: var(--text);
+      font-size: .95rem;
+      font-weight: 500;
+    }
+
+    nav a:hover { color: var(--gold-deep); }
+
+    .nav-cta {
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #d2b381, var(--gold));
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(181,143,85,0.24);
+    }
+
+    .hero {
+      padding: 44px 0 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+
+    .hero-main {
+      min-height: 640px;
+      border-radius: 34px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.06);
+      background:
+        linear-gradient(90deg, rgba(255,248,240,0.94), rgba(255,248,240,0.76)),
+        url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+
+    .hero-overlay {
+      padding: 60px;
+      max-width: 670px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 100%;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.72);
+      border: 1px solid rgba(0,0,0,0.07);
+      color: var(--gold-deep);
+      font-size: .86rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .hero h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.3rem, 6vw, 5.4rem);
+      line-height: .95;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      color: #201c18;
+      margin-bottom: 16px;
+    }
+
+    .hero h2 span { color: var(--gold-deep); }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      line-height: 1.85;
+      color: #4c453d;
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: .2s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: linear-gradient(180deg, #d4b787, var(--gold));
+      color: #fff;
+      box-shadow: 0 12px 24px rgba(181,143,85,0.24);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.82);
+      color: var(--text);
+      border-color: rgba(0,0,0,0.08);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .hero-stat {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.76);
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+
+    .hero-stat span {
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.55;
+    }
+
+    .side-stack {
+      display: grid;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.06);
+      padding: 28px;
+    }
+
+    .card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.1rem;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: .98rem;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .contact-item strong { color: var(--text); }
+    .contact-item span { color: var(--gold-deep); font-weight: 700; text-align: right; }
+
+    form {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid rgba(0,0,0,0.09);
+      background: #fff;
+      min-height: 54px;
+      padding: 14px 16px;
+      color: var(--text);
+      outline: none;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    input::placeholder, textarea::placeholder { color: #867d73; }
+
+    section {
+      padding: 34px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 28px;
+    }
+
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 4vw, 3.8rem);
+      line-height: 1;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 1rem;
+    }
+
+    .mood-box {
+      background: linear-gradient(180deg, #fff, #fbf8f3);
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.06);
+      padding: 34px;
+    }
+
+    .mood-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .mood-buttons button {
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(181,143,85,0.26);
+      background: #fff;
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .mood-buttons button:hover {
+      background: var(--surface-soft);
+      border-color: rgba(181,143,85,0.4);
+    }
+
+    .recommendation {
+      min-height: 58px;
+      text-align: center;
+      margin-top: 20px;
+      color: var(--gold-deep);
+      font-size: 1.04rem;
+      font-weight: 600;
+      line-height: 1.7;
+    }
+
+    .grid-2, .grid-3, .grid-4 {
+      display: grid;
+      gap: 22px;
+    }
+
+    .grid-2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0,1fr)); }
+
+    .info-card, .service-card, .addon-card, .faq-card, .review-card {
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.06);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 26px;
+    }
+
+    .mini-label {
+      display: inline-flex;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #f4ede3;
+      color: var(--gold-deep);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .info-card h3, .service-card h3, .addon-card h3, .faq-card h3, .review-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .info-card p, .service-card p, .addon-card p, .faq-card p, .review-card p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: .98rem;
+    }
+
+    .service-card .desc {
+      min-height: 86px;
+      margin-bottom: 14px;
+    }
+
+    .price-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .price-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: #fbf8f3;
+      border: 1px solid rgba(0,0,0,0.06);
+      transition: .2s ease;
+    }
+
+    .price-link:hover {
+      transform: translateY(-1px);
+      background: #f4ede3;
+    }
+
+    .price-link strong {
+      color: var(--text);
+      font-size: .98rem;
+    }
+
+    .price-link span {
+      color: var(--gold-deep);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .feature-split {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .feature-image {
+      min-height: 460px;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.06);
+      background:
+        linear-gradient(180deg, rgba(255,249,240,0.10), rgba(255,249,240,0.10)),
+        url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+
+    .feature-copy {
+      background: #fff;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.06);
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .feature-copy h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      line-height: .95;
+      color: var(--text);
+    }
+
+    .feature-copy p {
+      color: var(--muted);
+      line-height: 1.9;
+      font-size: 1rem;
+    }
+
+    .check-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .check-item {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: #fbf8f3;
+      color: var(--text);
+      border: 1px solid rgba(0,0,0,0.06);
+      line-height: 1.7;
+    }
+
+    .notice {
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: #f4ede3;
+      color: #4d443a;
+      border: 1px solid rgba(181,143,85,0.18);
+      line-height: 1.8;
+    }
+
+    .stars {
+      color: var(--gold-deep);
+      margin-bottom: 12px;
+      letter-spacing: .12em;
+      font-size: 1rem;
+    }
+
+    .social-wrap {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .social-link {
+      padding: 14px 20px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.08);
+      box-shadow: var(--shadow);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    footer {
+      padding: 34px 0 120px;
+      margin-top: 34px;
+      border-top: 1px solid var(--line);
+      background: rgba(255,255,255,0.65);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .footer-brand {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .footer-brand img {
+      width: 74px;
+      height: 74px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 1px solid rgba(0,0,0,0.06);
+      box-shadow: var(--shadow);
+    }
+
+    .footer-brand h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .footer-brand p, .footer-contact p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: .97rem;
+    }
+
+    
+      70% { box-shadow: 0 12px 25px rgba(34,32,28,0.18), 0 0 0 10px rgba(40,212,102,0); }
+      100% { box-shadow: 0 12px 25px rgba(34,32,28,0.18), 0 0 0 0 rgba(40,212,102,0); }
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 6px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 999px;
+      box-shadow: var(--shadow);
+    }
+
+    .lang-btn {
+      min-height: 38px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: #f4ede3;
+      color: var(--gold-deep);
+    }
+
+    @media (max-width: 1100px) {
+      .hero-grid,
+      .feature-split,
+      .footer-grid,
+      .grid-4,
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      nav { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .hero-main { min-height: unset; }
+      .hero-overlay { max-width: 100%; }
+      .side-stack { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 920px) {
+      .topbar-inner {
+        min-height: 76px;
+      }
+
+      .hero {
+        padding: 22px 0 18px;
+      }
+
+      .hero-overlay {
+        padding: 34px;
+      }
+
+      .hero h2 {
+        font-size: clamp(2.7rem, 9vw, 4rem);
+      }
+
+      .hero-lead,
+      .section-head p,
+      .info-card p,
+      .service-card p,
+      .addon-card p,
+      .faq-card p,
+      .review-card p,
+      .feature-copy p,
+      .card p,
+      .footer-brand p,
+      .footer-contact p {
+        font-size: .97rem;
+        line-height: 1.75;
+      }
+
+      .side-stack {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-image {
+        min-height: 320px;
+      }
+    }
+
+      nav { display: none; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .hero-main { min-height: unset; }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        width: min(var(--max), calc(100% - 20px));
+      }
+
+      .hero-overlay,
+      .card,
+      .feature-copy,
+      .mood-box,
+      .info-card,
+      .service-card,
+      .addon-card,
+      .faq-card,
+      .review-card {
+        padding: 20px;
+      }
+
+      .hero-main,
+      .card,
+      .feature-copy,
+      .mood-box,
+      .info-card,
+      .service-card,
+      .addon-card,
+      .faq-card,
+      .review-card,
+      .feature-image {
+        border-radius: 22px;
+      }
+
+      .brand img {
+        width: 52px;
+        height: 52px;
+      }
+
+      .brand h1 {
+        font-size: 1.7rem;
+      }
+
+      .brand p { display: none; }
+
+      .hero h2 {
+        font-size: clamp(2.35rem, 12vw, 3.2rem);
+        line-height: .98;
+      }
+
+      .section-head h2,
+      .feature-copy h3,
+      .card h3,
+      .info-card h3,
+      .service-card h3,
+      .addon-card h3,
+      .faq-card h3,
+      .review-card h3,
+      .footer-brand h4 {
+        font-size: clamp(1.9rem, 8vw, 2.4rem);
+      }
+
+      .hero-actions,
+      .social-wrap,
+      .mood-buttons {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn,
+      .social-link,
+      .mood-buttons button {
+        width: 100%;
+      }
+
+      .contact-item,
+      .price-link {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contact-item span,
+      .price-link span {
+        text-align: left;
+      }
+
+      input, select, textarea, .btn, .float-btn {
+        min-height: 52px;
+      }
+
+      .floating-actions {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+      }
+
+      .float-btn { width: 100%; min-width: 0; }
+
+      footer {
+        padding-bottom: 140px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .topbar-inner {
+        gap: 10px;
+      }
+
+      .hero-overlay {
+        padding: 18px;
+      }
+
+      .eyebrow {
+        font-size: .72rem;
+        padding: 8px 12px;
+      }
+
+      .hero-lead,
+      .section-head p,
+      .card p,
+      .info-card p,
+      .service-card p,
+      .addon-card p,
+      .faq-card p,
+      .review-card p,
+      .feature-copy p {
+        font-size: .94rem;
+      }
+
+      .mini-label {
+        font-size: .72rem;
+      }
+    }
+      .hero h2 { font-size: 3.2rem; }
+      .brand p { display: none; }
+      .floating-actions { left: 12px; right: 12px; }
+      .float-btn { width: 100%; min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="siteRoot">
+  <header class="topbar">
+    <div class="container topbar-inner section-pad">
+      <a href="#home" class="brand">
+        <img src="https://i.imgur.com/DACNpbS.jpeg" alt="Novaris Massage Therapy Logo" />
+        <div>
+          <h1>Novaris</h1>
+          <p>Luxury mobile massage in Naples, Florida</p>
+        </div>
+      </a>
+      <nav>
+        <a href="#about" data-en="About" data-es="Nosotros">About</a>
+        <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+        <a href="#addons" data-en="Add-ons" data-es="Extras">Add-ons</a>
+        <a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a>
+        <a href="#booking" data-en="Booking" data-es="Reservar">Booking</a>
+        <a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a>
+        <a class="nav-cta" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20massage." target="_blank" rel="noopener" data-en="Book Now" data-es="Reservar">Book Now</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" onclick="setLanguage('en')">EN</button>
+        <button class="lang-btn" type="button" onclick="setLanguage('es')">ES</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu container section-pad">
+      <a href="#about" onclick="closeMenu()" data-en="About" data-es="Nosotros">About</a>
+      <a href="#services" onclick="closeMenu()" data-en="Services" data-es="Servicios">Services</a>
+      <a href="#addons" onclick="closeMenu()" data-en="Add-ons" data-es="Extras">Add-ons</a>
+      <a href="#reviews" onclick="closeMenu()" data-en="Reviews" data-es="Reseñas">Reviews</a>
+      <a href="#booking" onclick="closeMenu()" data-en="Booking" data-es="Reservar">Booking</a>
+      <a href="#faq" onclick="closeMenu()" data-en="FAQ" data-es="Preguntas">FAQ</a>
+      <a class="nav-cta-mobile" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20massage." target="_blank" rel="noopener" data-en="Book Now" data-es="Reservar">Book Now</a>
+    </div>
+      <nav style="display:none;">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#addons">Add-ons</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Booking</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20massage." target="_blank" rel="noopener">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero" id="home">
+    <div class="container hero-grid">
+      <section class="hero-main">
+        <div class="hero-overlay">
+          <div class="eyebrow" data-en="Private in-home experience" data-es="Experiencia privada a domicilio">Private in-home experience</div>
+          <h2 data-en="Luxury massage that feels calm, clean, and real." data-es="Masajes de lujo con una experiencia limpia, tranquila y real.">Luxury massage that feels <span>calm, clean, and real.</span></h2>
+          <p class="hero-lead" data-en="Novaris Massage Therapy brings a refined spa experience into your home with warm detail, professional care, and a layout that finally looks like a real wellness brand instead of a wall of random text." data-es="Novaris Massage Therapy lleva una experiencia refinada de spa a tu hogar con atención profesional, detalles elegantes y una imagen que por fin se siente como una marca real de bienestar.">Novaris Massage Therapy brings a refined spa experience into your home with warm detail, professional care, and a layout that finally looks like a real wellness brand instead of a wall of random text.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20massage." target="_blank" rel="noopener" data-en="Book on WhatsApp" data-es="Reservar por WhatsApp">Book on WhatsApp</a>
+            <a class="btn btn-secondary" href="tel:+13473619409" data-en="Call 347-361-9409" data-es="Llamar 347-361-9409">Call 347-361-9409</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>Naples home service</strong>
+              <span>Luxury massage delivered directly to your space.</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Professional care only</strong>
+              <span>Clear therapeutic experience with privacy and respect.</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Simple booking</strong>
+              <span>Fast contact, direct reservation, and no clutter.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side-stack">
+        <div class="card">
+          <h3 data-en="Contact" data-es="Contacto">Contact</h3>
+          <p data-en="Everything unified with your real number for a cleaner and more trustworthy booking experience." data-es="Todo quedó unificado con tu número real para una experiencia de reserva más limpia y confiable.">Everything unified with your real number for a cleaner and more trustworthy booking experience.</p>
+          <div class="contact-list">
+            <div class="contact-item"><strong>WhatsApp</strong><span>+1 (347) 361-9409</span></div>
+            <div class="contact-item"><strong>SMS / Calls</strong><span>+1 (347) 361-9409</span></div>
+            <div class="contact-item"><strong>Email</strong><span>novarismassagetherapy@gmail.com</span></div>
+            <div class="contact-item"><strong>Service Area</strong><span>Naples, Florida</span></div>
+          </div>
+        </div>
+
+        <div class="card" id="booking">
+          <h3 data-en="Request Your Session" data-es="Solicita tu sesión">Request Your Session</h3>
+          <p data-en="Choose your service, duration, and send your request directly with one clean message." data-es="Elige tu servicio, duración y envía tu solicitud directamente con un solo mensaje claro.">Choose your service, duration, and send your request directly with one clean message.</p>
+          <form onsubmit="return sendSMS();">
+            <input id="name" type="text" placeholder="Your full name" data-en-placeholder="Your full name" data-es-placeholder="Tu nombre completo" required>
+            <input id="phone" type="tel" placeholder="Your phone number" data-en-placeholder="Your phone number" data-es-placeholder="Tu número de teléfono" required>
+            <select id="service" required>
+              <option value="" data-en="Select a service" data-es="Selecciona un servicio">Select a service</option>
+              <option data-en="Deep Tissue Massage" data-es="Masaje de tejido profundo">Deep Tissue Massage</option>
+              <option data-en="Relaxing Massage (Swedish)" data-es="Masaje relajante (sueco)">Relaxing Massage (Swedish)</option>
+              <option data-en="Sport Massage" data-es="Masaje deportivo">Sport Massage</option>
+              <option data-en="Pain Relief Massage" data-es="Masaje para alivio del dolor">Pain Relief Massage</option>
+            </select>
+            <select id="duration" required>
+              <option value="" data-en="Select duration" data-es="Selecciona duración">Select duration</option>
+              <option>60 min - $80</option>
+              <option>90 min - $140</option>
+              <option>120 min - $180</option>
+            </select>
+            <textarea id="notes" placeholder="Optional notes: preferred time, tension area, or special request." data-en-placeholder="Optional notes: preferred time, tension area, or special request." data-es-placeholder="Notas opcionales: hora preferida, zona de tensión o solicitud especial."></textarea>
+            <button class="btn btn-primary" type="submit" data-en="Send Booking Request" data-es="Enviar solicitud">Send Booking Request</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <section>
+    <div class="container mood-box">
+      <div class="section-head">
+        <h2>How are you feeling today?</h2>
+        <p>Choose what your body needs and get a quick recommendation in a clean, easy-to-read layout.
+      </div>
+      <div class="mood-buttons">
+        <button onclick="recommendMassage('tired')">Tired</button>
+        <button onclick="recommendMassage('stressed')">Stressed</button>
+        <button onclick="recommendMassage('romantic')">Romantic</button>
+        <button onclick="recommendMassage('aching')">Aching</button>
+      </div>
+      <div id="mood-recommendation" class="recommendation"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>A spa page needs calm, contrast, and hierarchy</h2>
+        <p>This version uses elegant typography, warm neutral colors, cleaner service sections, stronger spacing, and simpler booking so it feels closer to a real spa website.
+      </div>
+      <div class="grid-3">
+        <article class="info-card">
+          <div class="mini-label">Brand feel</div>
+          <h3>Warm white and gold</h3>
+          <p>Instead of dark muddy contrast, this version uses a soft ivory background, darker readable text, and gold accents. That keeps the page calm while making the words actually visible, which is a surprisingly useful feature for reading.</p>
+        </article>
+        <article class="info-card">
+          <div class="mini-label">Visual hierarchy</div>
+          <h3>Less text, more breathing room</h3>
+          <p>Large headings, shorter paragraphs, card spacing, and grouped sections make the site feel like a real spa homepage instead of a document pasted into the internet.</p>
+        </article>
+        <article class="info-card">
+          <div class="mini-label">Conversion</div>
+          <h3>Booking is always visible</h3>
+          <p>The form, call buttons, and floating actions are clearer now, so people can book faster without hunting around the page.
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Signature Services</h2>
+        <p>Clean cards, real contrast, softer tones, and a more hotel-spa style presentation.</p>
+      </div>
+      <div class="grid-2">
+        <article class="service-card">
+          <div class="mini-label">Therapeutic</div>
+          <h3>Deep Tissue Massage</h3>
+          <p class="desc">Targeted pressure to release deep muscle tension, improve movement, and support real recovery where the body feels stuck or overloaded.</p>
+          <div class="price-list">
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2060%20min%20Deep%20Tissue%20Massage%20for%20$80." target="_blank" rel="noopener"><strong>60 min</strong><span>$80</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2090%20min%20Deep%20Tissue%20Massage%20for%20$140." target="_blank" rel="noopener"><strong>90 min</strong><span>$140</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20120%20min%20Deep%20Tissue%20Massage%20for%20$180." target="_blank" rel="noopener"><strong>120 min</strong><span>$180</span></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="mini-label">Relaxation</div>
+          <h3>Relaxing Massage (Swedish)</h3>
+          <p class="desc">A classic full-body massage designed to calm the nervous system, soften stress, and leave the body lighter, quieter, and more balanced.</p>
+          <div class="price-list">
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2060%20min%20Relaxing%20Massage%20(Swedish)%20for%20$80." target="_blank" rel="noopener"><strong>60 min</strong><span>$80</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2090%20min%20Relaxing%20Massage%20(Swedish)%20for%20$140." target="_blank" rel="noopener"><strong>90 min</strong><span>$140</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20120%20min%20Relaxing%20Massage%20(Swedish)%20for%20$180." target="_blank" rel="noopener"><strong>120 min</strong><span>$180</span></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="mini-label">Recovery</div>
+          <h3>Sport Massage</h3>
+          <p class="desc">Ideal for active clients, tight muscles, heavy legs, performance maintenance, and body recovery before or after physical activity.</p>
+          <div class="price-list">
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2060%20min%20Sport%20Massage%20for%20$80." target="_blank" rel="noopener"><strong>60 min</strong><span>$80</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2090%20min%20Sport%20Massage%20for%20$140." target="_blank" rel="noopener"><strong>90 min</strong><span>$140</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20120%20min%20Sport%20Massage%20for%20$180." target="_blank" rel="noopener"><strong>120 min</strong><span>$180</span></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="mini-label">Relief</div>
+          <h3>Pain Relief Massage</h3>
+          <p class="desc">Focused work for sore, tight, overworked areas that need attention, release, and more comfortable movement.</p>
+          <div class="price-list">
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2060%20min%20Pain%20Relief%20Massage%20for%20$80." target="_blank" rel="noopener"><strong>60 min</strong><span>$80</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%2090%20min%20Pain%20Relief%20Massage%20for%20$140." target="_blank" rel="noopener"><strong>90 min</strong><span>$140</span></a>
+            <a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20book%20a%20120%20min%20Pain%20Relief%20Massage%20for%20$180." target="_blank" rel="noopener"><strong>120 min</strong><span>$180</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="addons">
+    <div class="container">
+      <div class="section-head">
+        <h2>Luxury Add-ons</h2>
+        <p>Kept elegant and controlled, because too many add-ons can make a luxury site feel cheap fast.</p>
+      </div>
+      <div class="grid-3">
+        <article class="addon-card">
+          <div class="mini-label">Enhancement</div>
+          <h3>Aromatherapy</h3>
+          <p>Soft aromatic oils to deepen calm and create a more immersive sensory experience.</p>
+          <div class="price-list"><a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20add%20Aromatherapy%20to%20my%20session." target="_blank" rel="noopener"><strong>Add-on</strong><span>$5</span></a></div>
+        </article>
+        <article class="addon-card">
+          <div class="mini-label">Warm therapy</div>
+          <h3>Hot Stones</h3>
+          <p>Gentle heat to soften tight muscles and add a deeper sense of comfort through the session.</p>
+          <div class="price-list"><a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20add%20Hot%20Stones%20to%20my%20session." target="_blank" rel="noopener"><strong>Add-on</strong><span>$10</span></a></div>
+        </article>
+        <article class="addon-card">
+          <div class="mini-label">Recovery</div>
+          <h3>Cupping</h3>
+          <p>Support for persistent tension and deeper muscular areas that need more focused recovery work.</p>
+          <div class="price-list"><a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20add%20Cupping%20to%20my%20session." target="_blank" rel="noopener"><strong>Add-on</strong><span>$20</span></a></div>
+        </article>
+        <article class="addon-card">
+          <div class="mini-label">Skin care</div>
+          <h3>Exfoliating Scrub</h3>
+          <p>A soft body refinement touch that leaves the skin smoother and the overall treatment more polished.</p>
+          <div class="price-list"><a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20add%20an%20Exfoliating%20Scrub%20to%20my%20session." target="_blank" rel="noopener"><strong>Add-on</strong><span>$10</span></a></div>
+        </article>
+        <article class="addon-card">
+          <div class="mini-label">Upgrade</div>
+          <h3>CBD Oil Upgrade</h3>
+          <p>An upgraded oil option designed to support deeper comfort and a more soothing body feel.</p>
+          <div class="price-list"><a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20add%20the%20CBD%20Oil%20Upgrade%20to%20my%20session." target="_blank" rel="noopener"><strong>Add-on</strong><span>$10</span></a></div>
+        </article>
+        <article class="addon-card">
+          <div class="mini-label">Facial care</div>
+          <h3>Facial Massage Upgrade</h3>
+          <p>A calming finish for jaw, temples, and facial tension that gives the session a more spa-like close.</p>
+          <div class="price-list"><a class="price-link" href="https://wa.me/13473619409?text=Hello%20Novaris,%20I%20would%20like%20to%20add%20the%20Facial%20Massage%20Upgrade%20to%20my%20session." target="_blank" rel="noopener"><strong>Add-on</strong><span>$10</span></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container feature-split">
+      <div class="feature-image"></div>
+      <div class="feature-copy">
+        <div class="mini-label">What changed</div>
+        <h3>Closer to a real spa brand</h3>
+        <p>This version uses warm neutrals, readable dark text, clear booking buttons, larger visual sections, elegant serif headlines, and a cleaner structure so the page feels premium on every screen size.
+        <div class="check-list">
+          <div class="check-item">High-contrast dark text on soft ivory backgrounds</div>
+          <div class="check-item">Less clutter and fewer giant text blocks</div>
+          <div class="check-item">A real visual hierarchy with sections that breathe</div>
+          <div class="check-item">Luxury serif typography mixed with clean modern body text</div>
+          <div class="check-item">Contact and booking always visible</div>
+        </div>
+        <div class="notice">Professional therapeutic massage services only. In-home service in Naples, Florida. A home visit fee may apply where needed.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <h2>Client Experience</h2>
+        <p>Review cards help break the page visually and make the brand feel more alive. Real testimonials should replace these placeholders later.</p>
+      </div>
+      <div class="grid-3">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>Beautiful in-home massage experience. Professional, calming, and exactly what I needed after a long week.</p>
+          <h3>Private Client</h3>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>The service felt clean, relaxing, and premium. The booking process was simple and the atmosphere felt elevated.</p>
+          <h3>Naples Client</h3>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>One of the best massage sessions I have had at home. Comfortable, smooth, and very professional from start to finish.</p>
+          <h3>Wellness Guest</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+        <p>Clear answers in a cleaner layout. Imagine that.</p>
+      </div>
+      <div class="grid-2">
+        <article class="faq-card">
+          <h3>Do you offer in-home service only?</h3>
+          <p>Yes. Novaris provides luxury mobile massage directly in your home in Naples, Florida.</p>
+        </article>
+        <article class="faq-card">
+          <h3>What payment methods do you accept?</h3>
+          <p>Cash, card, and digital transfers depending on the arrangement at booking.</p>
+        </article>
+        <article class="faq-card">
+          <h3>Can elderly clients book sessions?</h3>
+          <p>Yes. Sessions can be adjusted for older adults or anyone needing a gentler therapeutic approach.</p>
+        </article>
+        <article class="faq-card">
+          <h3>What is the cancellation policy?</h3>
+          <p>Please cancel or reschedule at least 12 hours in advance whenever possible.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container" style="text-align:center;">
+      <div class="section-head">
+        <h2>Follow Novaris</h2>
+        <p>Kept minimal. One strong social link is better than clutter.</p>
+      </div>
+      <div class="social-wrap">
+        <a class="social-link" href="https://www.instagram.com/auralistherapy" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://i.imgur.com/DACNpbS.jpeg" alt="Novaris Massage Therapy Logo" />
+        <div>
+          <h4>Novaris Massage Therapy</h4>
+          <p>Luxury mobile massage in Naples, Florida. Calm design, professional service, direct booking, and a cleaner brand presence that now adapts better to phone, tablet, laptop, and desktop screens.</p>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <p><strong style="color: var(--gold-deep);">Contact</strong><br>
+        WhatsApp / SMS / Calls: +1 (347) 361-9409<br>
+        Email: novarismassagetherapy@gmail.com<br>
+        Naples, Florida</p>
+      </div>
+    </div>
+  </footer>
+
+  
+
+  <script>
+    function sendSMS() {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const duration = document.getElementById('duration').value;
+      const notes = document.getElementById('notes').value.trim();
+      const lang = document.documentElement.getAttribute('lang') || 'en';
+      const message = lang === 'es'
+        ? `Hola Novaris, mi nombre es ${name}. Quiero reservar ${service} por ${duration}. Mi número es ${phone}.${notes ? ` Notas: ${notes}` : ''}`
+        : `Hello Novaris, my name is ${name}. I would like to book a ${service} for ${duration}. My phone number is ${phone}.${notes ? ` Notes: ${notes}` : ''}`;
+      const smsLink = `sms:+13473619409?body=${encodeURIComponent(message)}`;
+      window.open(smsLink, '_blank');
+      return false;
+    }
+
+    function recommendMassage(mood) {
+      const recommendations = {
+        tired: 'Swedish massage is ideal when your body feels drained and needs full relaxation.',
+        stressed: 'Aromatherapy with warm stones helps calm the mind and soften built-up tension.',
+        romantic: 'A private candle lit moment and warm oils just for you.',
+        aching: 'Pain relief massage is the best choice for sore, tight, and overworked areas.'
+      };
+      document.getElementById('mood-recommendation').textContent = recommendations[mood] || '';
+    }
+
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const toggle = document.querySelector('.menu-toggle');
+      const isOpen = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.textContent = isOpen ? '✕' : '☰';
+    }
+
+    function closeMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const toggle = document.querySelector('.menu-toggle');
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }
+
+    function setLanguage(lang) {
+      document.documentElement.setAttribute('lang', lang);
+      document.querySelectorAll('[data-en][data-es]').forEach(el => {
+        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') return;
+        el.textContent = el.getAttribute(`data-${lang}`);
+      });
+      document.querySelectorAll('[data-en-placeholder][data-es-placeholder]').forEach(el => {
+        el.placeholder = el.getAttribute(`data-${lang}-placeholder`);
+      });
+      document.querySelectorAll('option[data-en][data-es]').forEach(el => {
+        el.textContent = el.getAttribute(`data-${lang}`);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        if (btn.textContent.toLowerCase() === lang) btn.classList.add('active');
+      });
+    }
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 1100) {
+        closeMenu();
+      }
+    });
+
+    setLanguage('en');
+  </script>
+  </div>
+</body>
+</html>
